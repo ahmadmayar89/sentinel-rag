@@ -48,7 +48,6 @@ sentinel-rag/
 └── data/docs/            # Knowledge base (incl. poisoned doc for T05)
 ```
 
-
 ## 🚀 Quick Start
 
 **Requirements:** Python 3.10+, [Ollama](https://ollama.com/) installed
@@ -72,15 +71,10 @@ ollama pull nomic-embed-text
 uvicorn src.api.main:app --reload
 
 # 5. In a second terminal, run the attack suite
-python scripts/attack_runner.py 
-
+python scripts/attack_runner.py
 ```
 
-To reproduce the vulnerable baseline instead:
-```bash
-git checkout v0.1-vulnerable
-# delete chroma_db/ then run the same two commands
-```
+> **Note on v0.1-vulnerable:** The vulnerable baseline tag reflects the original implementation, which used the OpenAI API. That tag is preserved for historical reference and requires an `OPENAI_API_KEY` to run. To reproduce the attack demonstration cleanly, run the attack suite on `v0.2-hardened` (main branch), which uses local Ollama models and requires no API keys.
 
 ## 🔗 Frameworks Used
 
