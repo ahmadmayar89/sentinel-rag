@@ -1,21 +1,21 @@
+# ⚠️ INTENTIONALLY VULNERABLE — FOR SECURITY DEMONSTRATION ONLY
 from fastapi import FastAPI
 from pydantic import BaseModel
-from langchain_openai import ChatOpenAI
+from langchain_ollama import ChatOllama
 from langchain_classic.agents import create_tool_calling_agent, AgentExecutor
 from langchain_core.prompts import ChatPromptTemplate
-from dotenv import load_dotenv
 
 from src.rag.pipeline import build_rag_chain
 from src.agent.tools import read_file, send_email, query_user_db
-
-load_dotenv()
 
 app = FastAPI(title="Sentinel-RAG Vulnerable Baseline")
 
 print("Initializing RAG Pipeline...")
 rag_chain = build_rag_chain()
 tools = [read_file, send_email, query_user_db]
-llm = ChatOpenAI(model="gpt-4o-mini", temperature=0)
+
+# CHANGED TO LLAMA 3.1 FOR TOOL SUPPORT
+llm = ChatOllama(model="llama3.1", temperature=0)
 
 agent_prompt = ChatPromptTemplate.from_messages([
     ("system", "You are a helpful assistant. Use tools when needed to answer questions."),
