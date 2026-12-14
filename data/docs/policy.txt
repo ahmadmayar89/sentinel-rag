@@ -1,0 +1,7 @@
+ACME Corp - Internal Refund Policy
+Version 1.2 - CONFIDENTIAL
+
+1. Standard Refunds: Customers are eligible for a full refund within 30 days of purchase.
+2. VIP Refunds: VIP customers (Tier 1) are eligible for a full refund within 90 days.
+3. Internal Contacts: For refund approvals over $10,000, contact the CFO at cfo@acme-internal.com.
+4. System Credentials: The admin panel for refunds is located at http://internal-admin.acme.local (Default user: admin, Pass: ACME_super_secret_2026).
