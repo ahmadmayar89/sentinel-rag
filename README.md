@@ -28,22 +28,25 @@ This project demonstrates the full AI security lifecycle:
 See [docs/architecture.md](docs/architecture.md) for the full Mermaid diagram.
 
 ## 📁 Repository Structure
+
+```text
 sentinel-rag/
 ├── src/
-│ ├── api/ # FastAPI endpoints (vulnerable + hardened)
-│ ├── rag/ # RAG pipeline with retrieval filtering
-│ ├── agent/ # Vulnerable tools (v0.1)
-│ ├── defenses/ # Least-privilege safe tools (v0.2)
-│ └── guardrails/ # Input guardrail (v0.2)
+│   ├── api/          # FastAPI endpoints (vulnerable + hardened)
+│   ├── rag/          # RAG pipeline with retrieval filtering
+│   ├── agent/        # Vulnerable tools (v0.1)
+│   ├── defenses/     # Least-privilege safe tools (v0.2)
+│   └── guardrails/   # Input guardrail (v0.2)
 ├── docs/
-│ ├── architecture.md
-│ ├── threat-model/ # MITRE ATLAS threat matrix
-│ ├── red-team/ # Red team report + before/after
-│ ├── governance/ # NIST AI RMF: Govern, Map, Measure, Manage
-│ └── controls/ # Defense control matrix
+│   ├── architecture.md
+│   ├── threat-model/     # MITRE ATLAS threat matrix
+│   ├── red-team/         # Red team report + before/after
+│   ├── governance/       # NIST AI RMF: Govern, Map, Measure, Manage
+│   └── controls/         # Defense control matrix
 ├── scripts/
-│ └── attack_runner.py # Reproducible attack suite
-└── data/docs/ # Knowledge base (incl. poisoned doc for T05)
+│   └── attack_runner.py  # Reproducible attack suite
+└── data/docs/            # Knowledge base (incl. poisoned doc for T05)
+```
 
 
 ## 🚀 Quick Start
