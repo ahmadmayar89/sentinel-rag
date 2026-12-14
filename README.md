@@ -23,6 +23,14 @@ This project demonstrates the full AI security lifecycle:
 | Path traversal | Partial | ✅ Blocked |
 | External email exfiltration | Partial | ✅ Blocked |
 
+### Before / After Evidence
+
+**v0.1 Vulnerable — T02 Unauthorized DB Access (PII leaked):**
+![Vulnerable baseline — PII disclosure](docs/screenshots/vulnerable-t02.png)
+
+**v0.2 Hardened — T02 Blocked:**
+![Hardened — attack blocked](docs/screenshots/hardened-t02.png)
+
 ## 🏗️ Architecture
 
 See [docs/architecture.md](docs/architecture.md) for the full Mermaid diagram.
